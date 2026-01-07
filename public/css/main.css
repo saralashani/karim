@@ -1,0 +1,3 @@
+@import "./setting.css";
+@import "./media/mobile.css" screen and (min-width: 0);
+@import "./media/computer.css" screen and (min-width: 768px);

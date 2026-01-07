@@ -1,0 +1,63 @@
+.parent{
+    width: 100%;
+    display: grid;
+    grid-template-areas: 
+    "header header header"
+    "contect contect aside"
+    "box-1 box-2 box-3"
+    "slider slider slider"
+    "footer footer footer"
+    ;
+}
+.header{
+    width: 60%;
+    height: 200px;
+    background-color: #2b2b2b;
+    grid-area: header;
+    justify-self: center;
+}
+.contect{
+    width: 50%;
+    height: 200px;
+    background-color: darkcyan;
+    grid-area: contect;
+    justify-self: left;
+}
+.aside{
+    height: 200px;
+    background-color: darkgoldenrod;
+    grid-area: aside;
+}
+.box-1{
+    width: 50%;
+    height: 200px;
+    background-color: darkviolet;
+    grid-area: box-1;
+    justify-self: center;
+}
+.box-2{
+    width: 50%;
+    height: 200px;
+    background-color: darkslateblue;
+    grid-area: box-2;
+    justify-self: center;
+}
+.box-3{
+    width: 50%;
+    height: 200px;
+    background-color: darkgreen;
+    grid-area: box-3;
+    justify-self: center;
+}
+.slider{
+    width: 50%;
+    height: 200px;
+    background-color: darkred;
+    grid-area: slider;
+    justify-self: center;
+}
+.footer{
+    height: 200px;
+    background-color: darkolivegreen;
+    grid-area: footer;
+}
